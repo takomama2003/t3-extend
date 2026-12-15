@@ -8,6 +8,22 @@ T3 Extend is an unofficial, independent fork of [T3 Code](https://github.com/pin
 
 ![T3 Extend with threads grouped by project and a reply listing what it produced](./docs/fork/images/en/overview.png)
 
+## 👨‍💻 个人二次开发与工程实践
+
+T3 Extend 是我基于 [T3 Code](https://github.com/pingdotgg/t3code) 进行的独立二次开发版本。项目保留上游核心能力，并针对中文用户、跨设备使用和个人开发工作流进行了持续适配与扩展。
+
+### 重点实践方向
+
+- **中文化与本地化**：完善简体中文界面、设置项、帮助文档和中英文 README，关注中文字体、文案和交互的一致性。
+- **工作区与任务流改造**：围绕项目、工作树、线程和多面板协作场景，优化代码代理工作流中的文件、差异、浏览器和状态查看体验。
+- **跨设备连接与通知**：参与自托管连接、桌面端与移动端协同、Android 推送等能力的适配和文档整理。
+- **上游同步与发布维护**：跟进 T3 Code 上游版本，区分上游能力与 fork 自有改动，维护变更记录、发布版本和兼容性说明。
+
+### 作品集定位
+
+该项目适合体现我在 **开源项目二次开发、桌面/移动端产品适配、中文本地化、开发者工具工作流和持续维护** 方面的实践。T3 Extend 与 T3 Code 的关系、商标和许可边界以仓库中的 `NOTICE` 与 `TRADEMARK.md` 为准；个人贡献主要以本 fork 中的改造、同步、验证、文档和发布维护为准。
+
+
 ## Based on T3 Code
 
 T3 Extend is built on upstream T3 Code release **v0.1.13**. Every upstream release is merged in, and fork changes to upstream files stay small and marked, so upstream features and fixes keep arriving.
